@@ -1,0 +1,16 @@
+.DS_Store
+
+# React app (colors-app)
+colors-app/node_modules/
+colors-app/build/
+colors-app/coverage/
+colors-app/.env.local
+colors-app/.env.development.local
+colors-app/.env.test.local
+colors-app/.env.production.local
+colors-app/npm-debug.log*
+colors-app/yarn-debug.log*
+colors-app/yarn-error.log*
+
+colors-app/.pnp
+colors-app/.pnp.js
